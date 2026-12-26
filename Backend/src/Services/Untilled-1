@@ -1,0 +1,204 @@
+{
+  "candidate_name": "Ankur Singh",
+  "position_applied": "Backend Developer(Node.js)",
+  "date_of_interview": "2027-01-01",
+  "interviewer_name": "AI Interviewer",
+  "overall_recommendation": "Strongly Recommend",
+  "strength": [
+    "5 years of experience in developing scalable web applications using Node.js and Express.js",
+    "Strong proficiency in multiple databases including MongoDB, MySQL, and PostgreSQL",
+    "Demonstrated experience with cloud services like AWS and Google Cloud Platform",
+    "Proven track record of optimizing database queries and improving API response times"
+  ],
+  "area_for_improvement": [
+    "Could provide more quantifiable metrics on cloud infrastructure cost savings or scale",
+    "Resume is general full-stack focused, though heavily weighted toward backend and Node.js"
+  ],
+  "technical_assessment": {
+    "summary": "Ankur Singh has an exceptionally strong technical background matching the requirements for the Backend Developer role, backed by 5 years of professional experience with Node.js, Express.js, and databases.",
+    "skills": [
+      {
+        "skill": "Node.js & Express.js",
+        "assessment": "Strong",
+        "evidence": "Developed and maintained RESTful APIs using Node.js and Express.js, improving response times by 30%."
+      },
+      {
+        "skill": "Databases (MongoDB, MySQL, PostgreSQL)",
+        "assessment": "Strong",
+        "evidence": "Optimized database queries and designed efficient data models in MongoDB; listed PostgreSQL and MySQL in technical skills."
+      },
+      {
+        "skill": "Cloud Services (AWS, GCP)",
+        "assessment": "Good",
+        "evidence": "Listed AWS and Google Cloud Platform under technical skills and built full-stack applications with deployment experience."
+      },
+      {
+        "skill": "Version Control (Git)",
+        "assessment": "Strong",
+        "evidence": "Listed under Tools & Technologies and utilized in professional workflows."
+      }
+    ]
+  },
+  "matchScore": 95,
+  "technicalQuestions": [
+    {
+      "question": "How do you handle connection pooling and query optimization in MongoDB and relational databases like PostgreSQL?",
+      "intention": "To assess deep database management skills required for optimizing application performance.",
+      "answer": "I use proper indexing strategies, analyze execution plans, configure connection pooling limits based on load, and utilize projection to fetch only necessary fields."
+    },
+    {
+      "question": "Can you explain how you secure RESTful APIs built with Node.js?",
+      "intention": "To evaluate security best practices in API design.",
+      "answer": "I implement authentication and authorization using JWT and OAuth2, validate all incoming request payloads, sanitize inputs to prevent injection attacks, and use rate limiting."
+    }
+  ],
+  "behavioralQuestions": [
+    {
+      "question": "Describe a time when you had to collaborate with frontend developers to integrate APIs. How did you ensure a smooth process?",
+      "intention": "To evaluate cross-functional collaboration and communication skills.",
+      "answer": "I ensure clear API documentation, agree on request/response contracts early in the development cycle, and maintain open lines of communication for rapid feedback during integration."
+    },
+    {
+      "question": "Tell me about a time you optimized a backend service or database query that was underperforming.",
+      "intention": "To assess problem-solving skills and performance tuning experience.",
+      "answer": "At Tech Solutions Inc., I analyzed slow API response times, identified inefficient database queries, added appropriate indexes, and refactored middleware logic, which improved response times by 30%."
+    }
+  ],
+  "skillGaps": [],
+  "preparationPlan": [
+    {
+      "day": 1,
+      "focus": "Architecture and System Design",
+      "tasks": [
+        "Review microservices architecture principles",
+        "Brush up on scalable Node.js patterns and clustering"
+      ]
+    },
+    {
+      "day": 2,
+      "focus": "Database Performance",
+      "tasks": [
+        "Review advanced MongoDB aggregation framework and PostgreSQL indexing",
+        "Practice query optimization techniques"
+      ]
+    },
+    {
+      "day": 3,
+      "focus": "Cloud and DevOps",
+      "tasks": [
+        "Review AWS and GCP deployment strategies",
+        "Refresh Docker and CI/CD pipeline concepts"
+      ]
+    }
+  ]
+}
+[nodemon] restarting due to changes...
+[nodemon] starting `node server.js`
+◇ injected env (3) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+✅ Connected to database
+Server is running on port 3000
+{
+  "candidate_name": "Ankur Singh",
+  "position_applied": "Backend Developer (Node.js)",
+  "date_of_interview": "2027-01-01",
+  "interviewer_name": "AI Interviewer",
+  "overall_recommendation": "Strongly Recommend",
+  "strength": [
+    "5 years of professional software engineering experience focusing on Node.js and backend development",
+    "Strong background in designing RESTful APIs and optimizing database queries in MongoDB and MySQL",
+    "Familiarity with cloud services such as AWS and Google Cloud Platform",
+    "Experience in implementing authentication mechanisms like JWT and OAuth2"
+  ],
+  "area_for_improvement": [
+    "Could provide more quantifiable metrics on cloud infrastructure cost savings or specific AWS service optimization",
+    "Further emphasis on enterprise-level PostgreSQL tuning could be highlighted"
+  ],
+  "technical_assessment": {
+    "summary": "Ankur Singh exhibits a very strong alignment with the technical requirements for the Backend Developer position, backed by 5 years of practical experience in Node.js, Express.js, and database systems like MongoDB, MySQL, and PostgreSQL.",
+    "skills": [
+      {
+        "skill": "Node.js & Express.js",
+        "assessment": "Strong",
+        "evidence": "Developed and maintained RESTful APIs using Node.js and Express.js, improving response times by 30% at Tech Solutions Inc."
+      },
+      {
+        "skill": "Databases (MongoDB, MySQL, PostgreSQL)",
+        "assessment": "Strong",
+        "evidence": "Optimized database queries and designed efficient data models in MongoDB, with additional listed expertise in MySQL and PostgreSQL."
+      },
+      {
+        "skill": "Cloud Services (AWS, GCP)",
+        "assessment": "Good",
+        "evidence": "Listed AWS and Google Cloud Platform under technical skills and built scalable applications deployed in cloud environments."
+      },
+      {
+        "skill": "Version Control (Git)",
+        "assessment": "Strong",
+        "evidence": "Proficient in using Git for version control across multiple professional roles and projects."
+      }
+    ]
+  },
+  "matchScore": 95,
+  "technicalQuestions": [
+    {
+      "question": "How do you handle connection pooling and database query optimization in Node.js when working with MongoDB or PostgreSQL?",
+      "intention": "To test the candidate's practical knowledge of handling database performance bottlenecks and scalability challenges in Node.js.",
+      "answer": "I use connection pooling parameters to limit concurrent connections, index frequently queried fields, use projection to fetch only required fields, and analyze slow queries using execution plans (explain()) to optimize indexes."
+    },
+    {
+      "question": "Can you explain how you would design a secure authentication and authorization system using JWT and OAuth2 in a microservices or distributed Node.js architecture?",
+      "intention": "To assess security implementation skills and familiarity with stateless session management.",
+      "answer": "An authentication service issues a signed JWT upon successful user login with OAuth2. Microservices then validate the JWT signature statelessly using a shared secret or public key, while ensuring proper role-based access control checks in the middleware."
+    },
+    {
+      "question": "How do you handle error management and unhandled promise rejections in an asynchronous Node.js application?",
+      "intention": "To check application stability, error handling best practices, and logging strategies.",
+      "answer": "I wrap asynchronous controller logic in try-catch blocks or use wrapper functions to catch errors and pass them to centralized Express error-handling middleware. I also set up global listeners for uncaughtExceptions and unhandledRejections to gracefully log errors and restart the process safely."
+    }
+  ],
+  "behavioralQuestions": [
+    {
+      "question": "Describe a time when you had to collaborate with a front-end team to integrate APIs and resolve a performance issue. How did you handle it?",
+      "intention": "To evaluate cross-functional collaboration and communication skills.",
+      "answer": "In my previous role, we faced latency issues when fetching complex nested data for the React dashboard. I collaborated with the front-end team to identify payload bottlenecks, introduced GraphQL and pagination for data fetching, and reduced response times significantly."
+    },
+    {
+      "question": "Tell me about a time you had to optimize a backend service under tight deadlines. What steps did you take?",
+      "intention": "To gauge problem-solving skills under pressure and prioritization abilities.",
+      "answer": "I profiled the application bottlenecks using monitoring tools, identified an unindexed database query causing high CPU usage, added the necessary index immediately, and implemented caching for frequently requested static data to stabilize performance."
+    }
+  ],
+  "skillGaps": [
+    {
+      "skill": "Advanced enterprise-grade AWS serverless architectures (Lambda, DynamoDB)",
+      "severity": "low"
+    }
+  ],
+  "preparationPlan": [
+    {
+      "day": 1,
+      "focus": "Node.js & Architecture Review",
+      "tasks": [
+        "Review asynchronous programming patterns and event loop mechanics in Node.js",
+        "Prepare examples of RESTful API design patterns and versioning strategies"
+      ]
+    },
+    {
+      "day": 2,
+      "focus": "Database Optimization & Cloud Services",
+      "tasks": [
+        "Brush up on MongoDB aggregation pipelines and PostgreSQL indexing strategies",
+        "Review core AWS and Google Cloud services commonly used in backend deployments"
+      ]
+    },
+    {
+      "day": 3,
+      "focus": "Behavioral Alignment & Mock Interview",
+      "tasks": [
+        "Prepare STAR method responses based on past collaboration with front-end teams",
+        "Run through practice technical questions regarding security, caching, and scalability"
+      ]
+    }
+  ]
+}
+undefined
