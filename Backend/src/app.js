@@ -1,20 +1,26 @@
+
 const express = require('express');
 const cookieParser = require('cookie-parser');
-const app = express();
 const cors = require('cors');
+
+const app = express();
 
 app.use(express.json());
 app.use(cookieParser());
+
 app.use(cors({
-  origin: "http://localhost:5173",
+  origin: [
+    "http://localhost:5173",
+    process.env.FRONTEND_URL
+  ].filter(Boolean),
   credentials: true,
 }));
 
-//require all the routes here
+// Require all routes
 const authRouther = require("./routes/auth.routes");
 const interviewRouter = require("./routes/interview.routes");
 
-// using all the routes here
+// Use all routes
 app.use("/api/auth", authRouther);
 app.use("/api/interview", interviewRouter);
 
