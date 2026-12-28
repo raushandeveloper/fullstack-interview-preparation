@@ -94,9 +94,11 @@ ${interviewerName}`;
 }
 
 async function generatePdfFromHtml(htmlContent) {
+    const executablePath = await puppeteer.executablePath();
+
     const browser = await puppeteer.launch({
         headless: true,
-        executablePath: puppeteer.executablePath(),
+        executablePath,
         args: [
             "--no-sandbox",
             "--disable-setuid-sandbox",
@@ -109,7 +111,6 @@ async function generatePdfFromHtml(htmlContent) {
         const page = await browser.newPage();
 
         await page.setJavaScriptEnabled(false);
-
         await page.setRequestInterception(true);
 
         page.on("request", (request) => {
@@ -121,13 +122,11 @@ async function generatePdfFromHtml(htmlContent) {
             timeout: 30000
         });
 
-        const pdfBuffer = await page.pdf({
+        return await page.pdf({
             format: "A4",
             printBackground: true,
             preferCSSPageSize: true
         });
-
-        return pdfBuffer;
 
     } catch (error) {
         console.error("PDF Generation Error:", error.message);
@@ -137,6 +136,7 @@ async function generatePdfFromHtml(htmlContent) {
         await browser.close();
     }
 }
+
 function extractLinkedInUrls(resume) {
     const matches = resume.match(/(?:https?:\/\/)?(?:www\.)?linkedin\.com\/[^\s<>"']+/gi) || [];
 
